@@ -1,0 +1,10 @@
+name: GrassRemover
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+author: EnderDevelopment
+description: Removes grass, ferns, and vines in a 6x6x6 radius when using a stone hoe.
+api-version: "1.21"
+commands:
+  grassremover:
+    description: Main command for GrassRemover plugin.
+    usage: /grassremover
